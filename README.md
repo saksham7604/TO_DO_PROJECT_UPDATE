@@ -120,7 +120,7 @@ http://todo.local
 
 ---
 
-## 🤖 Jenkins CI/CD Pipeline
+## 🤖 Jenkins  Pipeline
 
 The Jenkins pipeline automates:
 
